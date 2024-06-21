@@ -1,0 +1,3 @@
+Welcome to the Azure-Bicep wiki!
+
+First thing first to know...
